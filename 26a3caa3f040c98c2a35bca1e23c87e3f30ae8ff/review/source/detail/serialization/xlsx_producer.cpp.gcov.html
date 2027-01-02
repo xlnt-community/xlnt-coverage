@@ -1,0 +1,131 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>LCOV - coverage.info - source/detail/serialization/xlsx_producer.cpp</title>
+  <link rel="stylesheet" type="text/css" href="../../../gcov.css">
+</head>
+
+<body>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="title">review summary</td></tr>
+            <tr><td class="ruler"><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+
+            <tr>
+              <td width="100%">
+                <table cellpadding=1 border=0 width="100%">
+          <tr>
+            <td width="10%" class="headerItem">Current view:</td>
+            <td width="10%" class="headerValue"><a href="../../../index.html" title="Click to go to top-level">top level</a> - source/detail/serialization/xlsx_producer.cpp<span style="font-size: 80%;"> (source / <a href="xlsx_producer.cpp.func-c.html" title="Click to go to function table">functions</a>)</span></td>
+            <td width="5%"></td>
+            <td width="5%"></td>
+            <td width="5%" class="headerCovTableHead">Coverage</td>
+            <td width="5%" class="headerCovTableHead" title="Covered + Uncovered code (not including EUB, ECB, DUB, DCB categories)">Total</td>
+            <td width="5%" class="headerCovTableHead" title="Exercised code only (CBC + GBC + GNC + GIC)">Hit</td>
+            <td width="5%" class="headerCovTableHeadUNC" title="Uncovered New Code (+ => 0):
+Newly added code is not tested">UNC</td>
+            <td width="5%" class="headerCovTableHeadGNC" title="Gained New Coverage (+ => 1):
+Newly added code is tested">GNC</td>
+            <td width="5%" class="headerCovTableHeadCBC" title="Covered Baseline Code (1 => 1):
+Unchanged code was tested before and is still tested">CBC</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Current:</td>
+            <td class="headerValue">coverage.info</td>
+            <td></td>
+            <td class="headerItem">Lines:</td>
+            <td class="headerCovTableEntryMed">76.9&nbsp;%</td>
+            <td class="headerCovTableEntry">13</td>
+            <td class="headerCovTableEntry">10</td>
+            <td class="headerCovTableEntry"><a href="#L2865" title="goto first UNC line">3</a></td>
+            <td class="headerCovTableEntry"><a href="#L2860" title="goto first GNC line">9</a></td>
+            <td class="headerCovTableEntry"><a href="#L3564" title="goto first CBC line">1</a></td>
+          </tr>
+          <tr>
+            <td class="headerItem">Current Date:</td>
+            <td class="headerValue">2027-01-02 17:56:50</td>
+            <td></td>
+            <td class="headerItem">Functions:</td>
+            <td class="headerCovTableEntryHi">100.0&nbsp;%</td>
+            <td class="headerCovTableEntry">1</td>
+            <td class="headerCovTableEntry">1</td>
+            <td class="headerCovTableEntry"></td>
+            <td class="headerCovTableEntry">1</td>
+            <td class="headerCovTableEntry"></td>
+          </tr>
+          <tr>
+            <td class="headerItem">Baseline:</td>
+            <td class="headerValue">coverage_master.info</td>
+            <td></td>
+            <td class="headerItem">Branches:</td>
+            <td class="headerCovTableEntryLo">66.7&nbsp;%</td>
+            <td class="headerCovTableEntry">6</td>
+            <td class="headerCovTableEntry">4</td>
+            <td class="headerCovTableEntry"><a href="#L2863" title="goto first UNC branch">2</a></td>
+            <td class="headerCovTableEntry"><a href="#L2863" title="goto first GNC branch">4</a></td>
+            <td class="headerCovTableEntry"></td>
+          </tr>
+          <tr>
+            <td class="headerItem">Baseline Date:</td>
+            <td class="headerValue">2027-01-02 17:56:46</td>
+            <td></td>
+          </tr>
+                  <tr><td><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr><td class="ruler"><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+          </table>
+
+          <table cellpadding=0 cellspacing=0 border=0>
+            <tr>
+              <td><br></td>
+            </tr>
+            <tr>
+              <td>
+<pre class="sourceHeading">             Branch data    TLA  Line data    Source code</pre>
+<pre class="source">
+  <span class="lineNumWithDelete">     ...</span>                              <span class="elidedSource">     (elided 2859 ignored lines)</span>
+<span id="L2860"><span class="lineNum">    2860</span>                 :<a href="#L2868" class="tlaBgGNC"  title="Next GNC group">GNC</a><span class="tlaGNC tlaBgGNC">           2 :         auto last = filter.bottom_right();</span></span>
+<span id="L2861"><span class="lineNum">    2861</span>                 :                : </span>
+<span id="L2862"><span class="lineNum">    2862</span>                 :                :         // Some readers don't accept &quot;$A:$C&quot; or &quot;$1:$5&quot; here.</span>
+<span id="L2863"><span class="lineNum">    2863</span>   [<span class="tlaECC" title="fallthrough branch &quot;1202 -&gt; 1203&quot; marked unreachable"> x </span><span class="tlaEUC" title="exception branch &quot;1202 -&gt; 3163&quot; marked unreachable"> x </span><span class="tlaUNC"> <a href="#L3558" title="UNC: fallthrough branch &quot;1203 -&gt; 1204&quot; was not taken" class="branchTla">-</a> </span><span class="tlaGNC"> <a href="#L2868" title="GNC: branch &quot;1203 -&gt; 1206&quot; was taken 2 times" class="branchTla">+</a> </span>]:<span class="tlaGNC">              2 :         if (filter.whole_row())</span></span>
+<span id="L2864"><span class="lineNum">    2864</span>                 :                :         {</span>
+<span id="L2865"><span class="lineNum">    2865</span>                 :<a href="#L3560" class="tlaBgUNC"  title="Next UNC group">UNC</a><span class="tlaUNC tlaBgUNC">           0 :             first.row_absolute(false);</span></span>
+<span id="L2866"><span class="lineNum">    2866</span>                 :<span class="tlaUNC">              0 :             last.row_absolute(false);</span></span>
+<span id="L2867"><span class="lineNum">    2867</span>                 :                :         }</span>
+<span id="L2868"><span class="lineNum">    2868</span>   [<span class="tlaECC" title="fallthrough branch &quot;1206 -&gt; 1207&quot; marked unreachable"> x </span><span class="tlaEUC" title="exception branch &quot;1206 -&gt; 3163&quot; marked unreachable"> x </span><span class="tlaGNC"> <a href="#L3558" title="GNC: fallthrough branch &quot;1207 -&gt; 1208&quot; was taken 1 time" class="branchTla">+</a> </span><span class="tlaGNC"> <a href="#L3558" title="GNC: branch &quot;1207 -&gt; 1210&quot; was taken 1 time" class="branchTla">+</a> </span>]:<a href="#L3562" class="tlaBgGNC"  title="Next GNC group">GNC</a><span class="tlaGNC tlaBgGNC">           2 :         else if (filter.whole_column())</span></span>
+<span id="L2869"><span class="lineNum">    2869</span>                 :                :         {</span>
+<span id="L2870"><span class="lineNum">    2870</span>                 :<span class="tlaGNC">              1 :             first.column_absolute(false);</span></span>
+<span id="L2871"><span class="lineNum">    2871</span>                 :<span class="tlaGNC">              1 :             last.column_absolute(false);</span></span>
+  <span class="lineNumWithDelete">     ...</span>                              <span class="elidedSource">     (elided 683 ignored lines)</span>
+<span id="L3555"><span class="lineNum">    3555</span>                 :                :     {</span>
+<span id="L3556"><span class="lineNum">    3556</span>                 :<span class="tlaGNC">            422 :         auto rel_iter = std::find_if(relationships.begin(), relationships.end(),</span></span>
+<span id="L3557"><span class="lineNum">    3557</span>                 :<span class="tlaGNC">           1045 :             [&amp;i](const relationship &amp;r) { return r.id() == &quot;rId&quot; + std::to_string(i); });</span></span>
+<span id="L3558"><span class="lineNum">    3558</span>         [<span class="tlaUNC"> <a href="#top" title="UNC: fallthrough branch &quot;58 -&gt; 59&quot; was not taken" class="branchTla">-</a> </span><span class="tlaGNC"> <a href="#top" title="GNC: branch &quot;58 -&gt; 66&quot; was taken 422 times" class="branchTla">+</a> </span>]:<span class="tlaGNC">            844 :         if (rel_iter == relationships.end())</span></span>
+<span id="L3559"><span class="lineNum">    3559</span>                 :                :         {</span>
+<span id="L3560"><span class="lineNum">    3560</span>                 :<a href="#top" class="tlaBgUNC"  title="Next UNC group">UNC</a><span class="tlaUNC tlaBgUNC">           0 :             throw xlnt::key_not_found(&quot;rId&quot; + std::to_string(i));</span></span>
+<span id="L3561"><span class="lineNum">    3561</span>                 :                :         }</span>
+<span id="L3562"><span class="lineNum">    3562</span>                 :<a href="#top" class="tlaBgGNC"  title="Next GNC group">GNC</a><span class="tlaGNC tlaBgGNC">         422 :         const auto &amp;relationship = *rel_iter;</span></span>
+<span id="L3563"><span class="lineNum">    3563</span>                 :                : </span>
+<span id="L3564"><span class="lineNum">    3564</span>                 :<a href="#top" class="tlaBgCBC"  title="Next CBC group">CBC</a><span class="tlaCBC tlaBgCBC">         844 :         write_start_element(xmlns, &quot;Relationship&quot;);</span></span>
+<span id="L3565"><span class="lineNum">    3565</span>                 :                : </span>
+  <span class="lineNumWithDelete">     ...</span>                              <span class="elidedSource">     (elided 66 ignored lines)</span>
+        </pre>
+              </td>
+            </tr>
+          </table>
+          <br>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="ruler"><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+            <tr><td class="versionInfo">Generated by: <a href="https://github.com/linux-test-project/lcov" target="_parent">LCOV version 2.6-beta</a></td></tr>
+          </table>
+          <br>
+
+</body>
+</html>
