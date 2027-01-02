@@ -1,0 +1,119 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>LCOV - coverage.info - source/workbook/streaming_workbook_reader.cpp</title>
+  <link rel="stylesheet" type="text/css" href="../../gcov.css">
+</head>
+
+<body>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="title">review summary</td></tr>
+            <tr><td class="ruler"><img src="../../glass.png" width=3 height=3 alt=""></td></tr>
+
+            <tr>
+              <td width="100%">
+                <table cellpadding=1 border=0 width="100%">
+          <tr>
+            <td width="10%" class="headerItem">Current view:</td>
+            <td width="10%" class="headerValue"><a href="../../index.html" title="Click to go to top-level">top level</a> - source/workbook/streaming_workbook_reader.cpp<span style="font-size: 80%;"> (source / <a href="streaming_workbook_reader.cpp.func-c.html" title="Click to go to function table">functions</a>)</span></td>
+            <td width="5%"></td>
+            <td width="5%"></td>
+            <td width="5%" class="headerCovTableHead">Coverage</td>
+            <td width="5%" class="headerCovTableHead" title="Covered + Uncovered code (not including EUB, ECB, DUB, DCB categories)">Total</td>
+            <td width="5%" class="headerCovTableHead" title="Exercised code only (CBC + GBC + GNC + GIC)">Hit</td>
+            <td width="5%" class="headerCovTableHeadUNC" title="Uncovered New Code (+ => 0):
+Newly added code is not tested">UNC</td>
+            <td width="5%" class="headerCovTableHeadUBC" title="Uncovered Baseline Code (0 => 0):
+Unchanged code was untested before, is untested now">UBC</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Current:</td>
+            <td class="headerValue">coverage.info</td>
+            <td></td>
+            <td class="headerItem">Lines:</td>
+            <td class="headerCovTableEntryLo">0.0&nbsp;%</td>
+            <td class="headerCovTableEntry">8</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry"><a href="#L135" title="goto first UNC line">5</a></td>
+            <td class="headerCovTableEntry"><a href="#L130" title="goto first UBC line">3</a></td>
+          </tr>
+          <tr>
+            <td class="headerItem">Current Date:</td>
+            <td class="headerValue">2027-01-02 11:00:28</td>
+            <td></td>
+            <td class="headerItem">Functions:</td>
+            <td class="headerCovTableEntryLo">0.0&nbsp;%</td>
+            <td class="headerCovTableEntry">1</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry">1</td>
+            <td class="headerCovTableEntry"></td>
+          </tr>
+          <tr>
+            <td class="headerItem">Baseline:</td>
+            <td class="headerValue">coverage_master.info</td>
+            <td></td>
+            <td class="headerItem">Branches:</td>
+            <td class="headerCovTableEntryLo">0.0&nbsp;%</td>
+            <td class="headerCovTableEntry">4</td>
+            <td class="headerCovTableEntry">0</td>
+            <td class="headerCovTableEntry"><a href="#L137" title="goto first UNC branch">4</a></td>
+            <td class="headerCovTableEntry"></td>
+          </tr>
+          <tr>
+            <td class="headerItem">Baseline Date:</td>
+            <td class="headerValue">2027-01-02 11:00:24</td>
+            <td></td>
+          </tr>
+                  <tr><td><img src="../../glass.png" width=3 height=3 alt=""></td></tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr><td class="ruler"><img src="../../glass.png" width=3 height=3 alt=""></td></tr>
+          </table>
+
+          <table cellpadding=0 cellspacing=0 border=0>
+            <tr>
+              <td><br></td>
+            </tr>
+            <tr>
+              <td>
+<pre class="sourceHeading">             Branch data    TLA  Line data    Source code</pre>
+<pre class="source">
+  <span class="lineNumWithDelete">     ...</span>                              <span class="elidedSource">     (elided 129 ignored lines)</span>
+<span id="L130"><span class="lineNum">     130</span>                 :<a href="#top" class="tlaBgUBC"  title="Next UBC group">UBC</a><span class="tlaUBC tlaBgUBC">           0 :     xlnt::detail::open_stream(static_cast&lt;std::ifstream &amp;&gt;(*stream_), filename);</span></span>
+<span id="L131"><span class="lineNum">     131</span>                 :<span class="tlaUBC">              0 :     open(*stream_);</span></span>
+<span id="L132"><span class="lineNum">     132</span>                 :<span class="tlaUBC">              0 : }</span></span>
+<span id="L133"><span class="lineNumWithDelete" title="removed line 134 from baseline version">     133</span>                 :                : </span>
+<span id="L134"><span class="lineNum">     134</span>                 :                : #if XLNT_HAS_FEATURE(U8_STRING_VIEW)</span>
+<span id="L135"><span class="lineNum">     135</span>                 :<a href="#top" class="tlaBgUNC"  title="Next UNC group">UNC</a><span class="tlaUNC tlaBgUNC">           0 : void streaming_workbook_reader::open(std::u8string_view filename)</span></span>
+<span id="L136"><span class="lineNum">     136</span>                 :                : {</span>
+<span id="L137"><span class="lineNum">     137</span>   [<span class="tlaEUC" title="fallthrough branch &quot;3 -&gt; 4&quot; marked unreachable"> x </span><span class="tlaEUC" title="exception branch &quot;3 -&gt; 12&quot; marked unreachable"> x </span><span class="tlaUNC"> <a href="#top" title="UNC: fallthrough branch &quot;5 -&gt; 6&quot; was not executed" class="branchTla">#</a> </span><span class="tlaUNC"> <a href="#top" title="UNC: branch &quot;5 -&gt; 7&quot; was not executed" class="branchTla">#</a> </span> :<span class="tlaUNC">              0 :     stream_.reset(new std::ifstream());</span></span>
+<span class="lineNum">        </span>          <span class="tlaUNC"> <a href="#top" title="UNC: fallthrough branch &quot;12 -&gt; 13&quot; was not executed" class="branchTla">#</a> </span><span class="tlaUNC"> <a href="#top" title="UNC: branch &quot;12 -&gt; 14&quot; was not executed" class="branchTla">#</a> </span>]
+<span id="L138"><span class="lineNum">     138</span>                 :<span class="tlaUNC">              0 :     xlnt::detail::open_stream(static_cast&lt;std::ifstream &amp;&gt;(*stream_), filename);</span></span>
+<span id="L139"><span class="lineNum">     139</span>                 :<span class="tlaUNC">              0 :     open(*stream_);</span></span>
+<span id="L140"><span class="lineNum">     140</span>                 :<span class="tlaUNC">              0 : }</span></span>
+<span id="L141"><span class="lineNum">     141</span>                 :                : #endif</span>
+<span id="L142"><span class="lineNum">     142</span>                 :                : </span>
+<span id="L143"><span class="lineNum">     143</span>                 :                : #if XLNT_HAS_FEATURE(FSTREAM_WIDE_OPEN)</span>
+<span id="L144"><span class="lineNum">     144</span>                 :                : void streaming_workbook_reader::open(const std::wstring &amp;filename)</span>
+<span id="L145"><span class="lineNum">     145</span>                 :                : {</span>
+  <span class="lineNumWithDelete">     ...</span>                              <span class="elidedSource">     (elided 37 ignored lines)</span>
+        </pre>
+              </td>
+            </tr>
+          </table>
+          <br>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="ruler"><img src="../../glass.png" width=3 height=3 alt=""></td></tr>
+            <tr><td class="versionInfo">Generated by: <a href="https://github.com/linux-test-project/lcov" target="_parent">LCOV version 2.6-beta</a></td></tr>
+          </table>
+          <br>
+
+</body>
+</html>
