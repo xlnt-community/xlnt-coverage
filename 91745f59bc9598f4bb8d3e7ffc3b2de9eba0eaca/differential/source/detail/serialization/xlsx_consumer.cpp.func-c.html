@@ -1,0 +1,850 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>LCOV - coverage.info - source/detail/serialization/xlsx_consumer.cpp - functions</title>
+  <link rel="stylesheet" type="text/css" href="../../../gcov.css">
+</head>
+
+<body>
+
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="title">differential code coverage report with master</td></tr>
+            <tr><td class="ruler"><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+
+            <tr>
+              <td width="100%">
+                <table cellpadding=1 border=0 width="100%">
+          <tr>
+            <td width="10%" class="headerItem">Current view:</td>
+            <td width="10%" class="headerValue"><a href="../../../index.html" title="Click to go to top-level">top level</a> - <a href="index.html" title="Click to go to directory source/detail/serialization">source/detail/serialization</a> - xlsx_consumer.cpp<span style="font-size: 80%;"> (<a href="xlsx_consumer.cpp.gcov.html" title="Click to go to source detail">source</a> / functions)</span></td>
+            <td width="5%"></td>
+            <td width="5%"></td>
+            <td width="5%" class="headerCovTableHead">Coverage</td>
+            <td width="5%" class="headerCovTableHead" title="Covered + Uncovered code (not including EUB, ECB, DUB, DCB categories)">Total</td>
+            <td width="5%" class="headerCovTableHead" title="Exercised code only (CBC + GBC + GNC + GIC)">Hit</td>
+            <td width="5%" class="headerCovTableHeadUNC" title="Uncovered New Code (+ => 0):
+Newly added code is not tested">UNC</td>
+            <td width="5%" class="headerCovTableHeadUBC" title="Uncovered Baseline Code (0 => 0):
+Unchanged code was untested before, is untested now">UBC</td>
+            <td width="5%" class="headerCovTableHeadGBC" title="Gained Baseline Coverage (0 => 1):
+Unchanged code is tested now">GBC</td>
+            <td width="5%" class="headerCovTableHeadGIC" title="Gained Included Coverage (# => 1):
+Previously unused code is tested now">GIC</td>
+            <td width="5%" class="headerCovTableHeadGNC" title="Gained New Coverage (+ => 1):
+Newly added code is tested">GNC</td>
+            <td width="5%" class="headerCovTableHeadCBC" title="Covered Baseline Code (1 => 1):
+Unchanged code was tested before and is still tested">CBC</td>
+            <td width="5%" class="headerCovTableHeadDUB" title="Deleted Uncovered Baseline (0 => -):
+Previously untested code has been deleted">DUB</td>
+            <td width="5%" class="headerCovTableHeadDCB" title="Deleted Covered Baseline (1 => -):
+Previously tested code has been deleted">DCB</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Current:</td>
+            <td class="headerValue">coverage.info</td>
+            <td></td>
+            <td class="headerItem">Lines:</td>
+            <td class="headerCovTableEntryMed">86.3&nbsp;%</td>
+            <td class="headerCovTableEntry">1887</td>
+            <td class="headerCovTableEntry">1628</td>
+            <td class="headerCovTableEntry"></td>
+            <td class="headerCovTableEntry">259</td>
+            <td class="headerCovTableEntry">22</td>
+            <td class="headerCovTableEntry">1</td>
+            <td class="headerCovTableEntry">23</td>
+            <td class="headerCovTableEntry">1582</td>
+            <td class="headerCovTableEntry">7</td>
+            <td class="headerCovTableEntry">17</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Current Date:</td>
+            <td class="headerValue">2027-01-02 16:29:08</td>
+            <td></td>
+            <td class="headerItem">Functions:</td>
+            <td class="headerCovTableEntryMed">84.1&nbsp;%</td>
+            <td class="headerCovTableEntry">88</td>
+            <td class="headerCovTableEntry">74</td>
+            <td class="headerCovTableEntry"></td>
+            <td class="headerCovTableEntry">14</td>
+            <td class="headerCovTableEntry"></td>
+            <td class="headerCovTableEntry"></td>
+            <td class="headerCovTableEntry">6</td>
+            <td class="headerCovTableEntry">68</td>
+            <td class="headerCovTableEntry"></td>
+            <td class="headerCovTableEntry">3</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Baseline:</td>
+            <td class="headerValue">coverage_master.info</td>
+            <td></td>
+            <td class="headerItem">Branches:</td>
+            <td class="headerCovTableEntryLo">60.1&nbsp;%</td>
+            <td class="headerCovTableEntry">1907</td>
+            <td class="headerCovTableEntry">1147</td>
+            <td class="headerCovTableEntry">6</td>
+            <td class="headerCovTableEntry">754</td>
+            <td class="headerCovTableEntry">17</td>
+            <td class="headerCovTableEntry"></td>
+            <td class="headerCovTableEntry">22</td>
+            <td class="headerCovTableEntry">1108</td>
+            <td class="headerCovTableEntry">33</td>
+            <td class="headerCovTableEntry">39</td>
+          </tr>
+          <tr>
+            <td class="headerItem">Baseline Date:</td>
+            <td class="headerValue">2027-01-02 16:29:07</td>
+            <td></td>
+          </tr>
+                  <tr><td><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr><td class="ruler"><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+          </table>
+
+          <center>
+          <table cellpadding=1 cellspacing=1 border=0>
+            <tr><td><br></td></tr>
+            <tr>
+              <td class="tableHead">Function Name <span  title="Click to sort table by function name" class="tableHeadSort"><a href="xlsx_consumer.cpp.func.html"><img src="../../../updown.png" width=10 height=14 alt="Sort by function name" title="Click to sort table by function name" border=0></a></span></td>
+              <td width="10%" class="tableHead">TLA</td>
+              <td class="tableHead">Hit count <span  title="Click to sort table by function hit count" class="tableHeadSort"><img src="../../../glass.png" width=10 height=14 alt="Sort by function hit count" title="Click to sort table by function hit count" border=0></span></td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L2367">_ZN4xlnt6detail13xlsx_consumer15read_chartsheetERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE</a></td>
+              <td class="tlaUBC">UBC</td>
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L2371">_ZN4xlnt6detail13xlsx_consumer16read_connectionsEv</a></td>
+              <td class="tlaUBC">UBC</td>
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L2383">_ZN4xlnt6detail13xlsx_consumer16read_dialogsheetERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE</a></td>
+              <td class="tlaUBC">UBC</td>
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L2391">_ZN4xlnt6detail13xlsx_consumer16read_pivot_tableEv</a></td>
+              <td class="tlaUBC">UBC</td>
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3270">_ZN4xlnt6detail13xlsx_consumer18read_unknown_partsEv</a></td>
+              <td class="tlaUBC">UBC</td>
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L2375">_ZN4xlnt6detail13xlsx_consumer20read_custom_propertyEv</a></td>
+              <td class="tlaUBC">UBC</td>
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L2426">_ZN4xlnt6detail13xlsx_consumer20read_shared_workbookEv</a></td>
+              <td class="tlaUBC">UBC</td>
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L2363">_ZN4xlnt6detail13xlsx_consumer22read_calculation_chainEv</a></td>
+              <td class="tlaUBC">UBC</td>
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L2379">_ZN4xlnt6detail13xlsx_consumer24read_custom_xml_mappingsEv</a></td>
+              <td class="tlaUBC">UBC</td>
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3274">_ZN4xlnt6detail13xlsx_consumer26read_unknown_relationshipsEv</a></td>
+              <td class="tlaUBC">UBC</td>
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3189">_ZN4xlnt6detail13xlsx_consumer26read_volatile_dependenciesEv</a></td>
+              <td class="tlaUBC">UBC</td>
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L2430">_ZN4xlnt6detail13xlsx_consumer30read_shared_workbook_user_dataEv</a></td>
+              <td class="tlaUBC">UBC</td>
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L2387">_ZN4xlnt6detail13xlsx_consumer33read_external_workbook_referencesEv</a></td>
+              <td class="tlaUBC">UBC</td>
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L2422">_ZN4xlnt6detail13xlsx_consumer37read_shared_workbook_revision_headersEv</a></td>
+              <td class="tlaUBC">UBC</td>
+              <td class="coverFnLo">0</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L1733">_ZN4xlnt6detail13xlsx_consumer15read_stylesheetERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">1</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3255">_ZZN4xlnt6detail13xlsx_consumer13read_drawingsENS_9worksheetERKNS_4pathEENKUlRKNS_12relationshipEE_clES8_</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">2</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3246">_ZN4xlnt6detail13xlsx_consumer13read_drawingsENS_9worksheetERKNS_4pathE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">3</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L117">_ZN12_GLOBAL__N_1L18is_valid_referenceERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">4</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L458">_ZN4xlnt6detail13xlsx_consumer4openERSi</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">4</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L1995">_ZN4xlnt6detail13xlsx_consumer22read_custom_propertiesEv</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">6</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3286">_ZN4xlnt6detail13xlsx_consumer11read_binaryERKNS_4pathE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">7</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3466">_ZN4xlnt6detail13xlsx_consumer18unexpected_elementERKN3xml5qnameE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">12</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3199">_ZN4xlnt6detail13xlsx_consumer13read_commentsENS_9worksheetE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">14</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3195">_ZN4xlnt6detail13xlsx_consumer17read_vml_drawingsENS_9worksheetE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">14</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L1082">_ZZN4xlnt6detail13xlsx_consumer18read_worksheet_endERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEENKUlRKNS_12relationshipEE_clESC_</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">50</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3278">_ZN4xlnt6detail13xlsx_consumer10read_imageERKNS_4pathE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">52</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L2395">_ZN4xlnt6detail13xlsx_consumer24read_shared_string_tableEv</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">69</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3171">_ZN4xlnt6detail13xlsx_consumer10read_themeEv</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">80</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L1959">_ZN4xlnt6detail13xlsx_consumer20read_core_propertiesEv</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">92</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L1980">_ZN4xlnt6detail13xlsx_consumer24read_extended_propertiesEv</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">92</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L2434">_ZN4xlnt6detail13xlsx_consumer15read_stylesheetEv</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">93</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L1883">_ZN4xlnt6detail13xlsx_consumer17populate_workbookEb</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">106</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L1922">_ZN4xlnt6detail13xlsx_consumer18read_content_typesEv</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">106</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L2012">_ZN4xlnt6detail13xlsx_consumer20read_office_documentERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE</a></td>
+              <td class="tlaGNC">GNC</td>
+              <td class="coverFnHi">106</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L452">_ZN4xlnt6detail13xlsx_consumer4readERSi</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">110</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L860">_ZZN4xlnt6detail13xlsx_consumer20read_worksheet_beginERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEENKUlRN3xml6parserEE0_clESC_</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">122</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L852">_ZZN4xlnt6detail13xlsx_consumer20read_worksheet_beginERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEENKUlRN3xml6parserEE_clESC_</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">122</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L437">_ZN4xlnt6detail13xlsx_consumerC2ERNS_8workbookE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">129</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L443">_ZN4xlnt6detail13xlsx_consumerD2Ev</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">129</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L378">_ZN12_GLOBAL__N_1L16parse_sheet_dataEPN3xml6parserERSt13unordered_mapINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES9_St4hashIS9_ESt8equal_toIS9_ESaISt4pairIKS9_S9_EEERN4xlnt6detail19shared_formula_dataE</a></td>
+              <td class="tlaGNC">GNC</td>
+              <td class="coverFnHi">133</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L469">_ZN4xlnt6detail13xlsx_consumer14read_worksheetERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">133</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L912">_ZN4xlnt6detail13xlsx_consumer24read_worksheet_sheetdataEv</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">133</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L988">_ZN4xlnt6detail13xlsx_consumer18read_worksheet_endERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">134</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L480">_ZN4xlnt6detail18read_defined_namesENS_9worksheetESt6vectorINS0_12defined_nameESaIS3_EE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">137</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L559">_ZN4xlnt6detail13xlsx_consumer20read_worksheet_beginERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE</a></td>
+              <td class="tlaGNC">GNC</td>
+              <td class="coverFnHi">138</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L464">_ZN4xlnt6detail13xlsx_consumer9read_cellEv</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">174</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L1465">_ZN4xlnt6detail13xlsx_consumer8has_cellEv</a></td>
+              <td class="tlaGNC">GNC</td>
+              <td class="coverFnHi">177</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L2333">_ZZN4xlnt6detail13xlsx_consumer20read_office_documentERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEENKUlRKSt4pairIS7_S7_EE_clESD_</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">212</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L571">_ZZN4xlnt6detail13xlsx_consumer20read_worksheet_beginERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEENKUlRKSt4pairIS7_S7_EE_clESD_</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">213</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3382">_ZN4xlnt6detail13xlsx_consumer15skip_attributesERKSt6vectorIN3xml5qnameESaIS4_EE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">230</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3398">_ZN4xlnt6detail13xlsx_consumer14skip_attributeERKN3xml5qnameE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">291</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L127">_ZN12_GLOBAL__N_1L17set_style_by_xfidERKSt6vectorISt4pairIN4xlnt6detail10style_implEmESaIS5_EEmRNS2_8optionalINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEEEE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">446</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3371">_ZN4xlnt6detail13xlsx_consumer15skip_attributesERKSt6vectorINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESaIS8_EE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">469</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3414">_ZN4xlnt6detail13xlsx_consumer22skip_remaining_contentERKN3xml5qnameE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">539</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L1742">_ZN4xlnt6detail13xlsx_consumer9read_partERKSt6vectorINS_12relationshipESaIS3_EE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">730</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3475">_ZN4xlnt6detail13xlsx_consumer14read_rich_textERKN3xml5qnameE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">782</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3307">_ZN4xlnt6detail13xlsx_consumer12read_variantEv</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">1063</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L1691">_ZN4xlnt6detail13xlsx_consumer18read_relationshipsERKNS_4pathE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">1286</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3633">_ZN4xlnt6detail13xlsx_consumer10read_colorEv</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">1457</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L146">_ZN12_GLOBAL__N_1L16type_from_stringERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">1551</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3393">_ZN4xlnt6detail13xlsx_consumer15skip_attributesEv</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">1606</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3406">_ZN4xlnt6detail13xlsx_consumer14skip_attributeERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">2155</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L175">_ZN12_GLOBAL__N_1L10parse_cellEjPN3xml6parserERSt13unordered_mapINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES9_St4hashIS9_ESt8equal_toIS9_ESaISt4pairIKS9_S9_EEERN4xlnt6detail19shared_formula_dataE</a></td>
+              <td class="tlaGNC">GNC</td>
+              <td class="coverFnHi">2176</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3664">_ZN4xlnt6detail13xlsx_consumer8manifestEv</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">2259</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L290">_ZN12_GLOBAL__N_1L9parse_rowEPN3xml6parserERSt6vectorIN4xlnt6detail4CellESaIS6_EERSt13unordered_mapINSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEESG_St4hashISG_ESt8equal_toISG_ESaISt4pairIKSG_SG_EEERNS5_19shared_formula_dataE</a></td>
+              <td class="tlaGNC">GNC</td>
+              <td class="coverFnHi">2290</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3294">_ZN4xlnt6detail13xlsx_consumer9read_textB5cxx11Ev</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">5561</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L97">_ZN12_GLOBAL__N_1L7is_trueERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">7257</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3449">_ZN4xlnt6detail13xlsx_consumer20expect_start_elementERKN3xml5qnameENS2_7contentE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">7324</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3437">_ZN4xlnt6detail13xlsx_consumer20expect_start_elementEN3xml7contentE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">12092</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3459">_ZN4xlnt6detail13xlsx_consumer18expect_end_elementERKN3xml5qnameE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">19278</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3114">_ZZN4xlnt6detail13xlsx_consumer15read_stylesheetEvENKUlRKSt4pairINS0_10style_implEmEE_clES6_</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">21244</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L56">_ZN12_GLOBAL__N_1L21string_arr_loop_equalILm2EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">26040</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFnAlias"><a href="xlsx_consumer.cpp.gcov.html#L56">_ZN12_GLOBAL__N_1L21string_arr_loop_equalILm4EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnAliasHi">21</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFnAlias"><a href="xlsx_consumer.cpp.gcov.html#L56">_ZN12_GLOBAL__N_1L21string_arr_loop_equalILm7EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnAliasHi">344</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFnAlias"><a href="xlsx_consumer.cpp.gcov.html#L56">_ZN12_GLOBAL__N_1L21string_arr_loop_equalILm6EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnAliasHi">561</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFnAlias"><a href="xlsx_consumer.cpp.gcov.html#L56">_ZN12_GLOBAL__N_1L21string_arr_loop_equalILm10EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnAliasHi">1156</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFnAlias"><a href="xlsx_consumer.cpp.gcov.html#L56">_ZN12_GLOBAL__N_1L21string_arr_loop_equalILm3EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnAliasHi">1763</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFnAlias"><a href="xlsx_consumer.cpp.gcov.html#L56">_ZN12_GLOBAL__N_1L21string_arr_loop_equalILm13EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnAliasHi">4637</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFnAlias"><a href="xlsx_consumer.cpp.gcov.html#L56">_ZN12_GLOBAL__N_1L21string_arr_loop_equalILm2EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnAliasHi">17558</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L3431">_ZN4xlnt6detail13xlsx_consumer10in_elementERKN3xml5qnameE</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">26062</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L69">_ZN12_GLOBAL__N_1L12string_equalILm2EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">64533</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFnAlias"><a href="xlsx_consumer.cpp.gcov.html#L69">_ZN12_GLOBAL__N_1L12string_equalILm4EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnAliasHi">21</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFnAlias"><a href="xlsx_consumer.cpp.gcov.html#L69">_ZN12_GLOBAL__N_1L12string_equalILm7EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnAliasHi">5465</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFnAlias"><a href="xlsx_consumer.cpp.gcov.html#L69">_ZN12_GLOBAL__N_1L12string_equalILm13EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnAliasHi">7595</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFnAlias"><a href="xlsx_consumer.cpp.gcov.html#L69">_ZN12_GLOBAL__N_1L12string_equalILm6EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnAliasHi">7806</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFnAlias"><a href="xlsx_consumer.cpp.gcov.html#L69">_ZN12_GLOBAL__N_1L12string_equalILm10EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnAliasHi">8988</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFnAlias"><a href="xlsx_consumer.cpp.gcov.html#L69">_ZN12_GLOBAL__N_1L12string_equalILm3EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnAliasHi">11674</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFnAlias"><a href="xlsx_consumer.cpp.gcov.html#L69">_ZN12_GLOBAL__N_1L12string_equalILm2EEEbRKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERAT__Kc</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnAliasHi">22984</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L79">_ZN12_GLOBAL__N_1L2qnERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEES7_</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">88066</td>
+              
+              
+              
+            </tr>
+            <tr>
+              <td class="coverFn"><a href="xlsx_consumer.cpp.gcov.html#L1460">_ZN4xlnt6detail13xlsx_consumer6parserEv</a></td>
+              <td class="tlaCBC">CBC</td>
+              <td class="coverFnHi">217829</td>
+              
+              
+              
+            </tr>
+          </table>
+          <br>
+          </center>
+          <table width="100%" border=0 cellspacing=0 cellpadding=0>
+            <tr><td class="ruler"><img src="../../../glass.png" width=3 height=3 alt=""></td></tr>
+            <tr><td class="versionInfo">Generated by: <a href="https://github.com/linux-test-project/lcov" target="_parent">LCOV version 2.6-beta</a></td></tr>
+          </table>
+          <br>
+
+</body>
+</html>
